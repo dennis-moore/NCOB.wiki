@@ -2,7 +2,7 @@ Welcome to the NCOB (New Controller On the Block) wiki!
 
 This repo is the beginning of a platform for integrating a Spring server with embedded control systems.
 
-Authors:
+Authors:  
 Dennis Moore  
 Alan Achtenberg  
 
