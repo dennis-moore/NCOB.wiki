@@ -19,14 +19,27 @@ Protobuf Setup:
 Follow instructions here - https://developers.google.com/protocol-buffers/
 
 To Do:  
-protobuf code  
-zeromq  
-client and server  
-database  
-spring server  
-simple control system on Pi  
+- Store the username in the session after successful authentication
+	- this creates a relationship between the user and their session id
+	- The username is also available via the security context - is this enough?
+- Implement a logout feature
+- Persist user sessions in mongo or redis?
+	- unsure on why this would be needed
+	- user sessions can be retrieved from the session registry
+		- persisting the user session with it's corresponding username would allow for tracking of logged in users?
+			- not sure if I need to care about session ids, but rather usernames
+- JWT?
+- add mongo client so we can connect to different collections as needed
+- add roles to security; user and admin
+- flesh out the login and register pages
+- docker to deploy our app and db
+- get current logged in user
+* https://www.mkyong.com/spring-security/get-current-logged-in-username-in-spring-security/
+* http://www.baeldung.com/get-user-in-spring-security
+- keep track of logged in users
+* http://www.baeldung.com/spring-security-track-logged-in-users
+* https://stackoverflow.com/questions/11271449/how-can-i-have-list-of-all-users-logged-in-via-spring-security-my-web-applicat/11272193
 
-Other:  
-file/picture sharer  
-twitter interface  
-EPL rest api's  
+
+
+
