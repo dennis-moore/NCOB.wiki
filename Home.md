@@ -18,6 +18,8 @@ To compile zmq programs, you must link with -lzmq (i.e. gcc hwserver.c -o hwserv
 Protobuf Setup:  
 Follow instructions here - https://developers.google.com/protocol-buffers/
 
+MongoDB Setup [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
+
 To Do:  
 - Store the username in the session after successful authentication
 	- this creates a relationship between the user and their session id
