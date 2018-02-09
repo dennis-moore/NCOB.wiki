@@ -33,13 +33,5 @@ To Do:
 - add roles to security; user and admin
 - flesh out the login and register pages
 - docker to deploy our app and db
-- get current logged in user
-* https://www.mkyong.com/spring-security/get-current-logged-in-username-in-spring-security/
-* http://www.baeldung.com/get-user-in-spring-security
-- keep track of logged in users
-* http://www.baeldung.com/spring-security-track-logged-in-users
-* https://stackoverflow.com/questions/11271449/how-can-i-have-list-of-all-users-logged-in-via-spring-security-my-web-applicat/11272193
-
-
-
-
+- get current logged in user; see [here](https://www.mkyong.com/spring-security/get-current-logged-in-username-in-spring-security/) and [here](http://www.baeldung.com/get-user-in-spring-security)
+- keep track of logged in users; [first](http://www.baeldung.com/spring-security-track-logged-in-users) and [second](https://stackoverflow.com/questions/11271449/how-can-i-have-list-of-all-users-logged-in-via-spring-security-my-web-applicat/11272193)
