@@ -1,24 +1,26 @@
-Welcome to the NCOB (New Controller On the Block) wiki!
+## Welcome to the NCOB (New Controller On the Block) wiki!
 
-This repo is the beginning of a platform for integrating a Spring server with embedded control systems.
+### This repo is the beginning of a platform for integrating a Spring server with embedded control systems.
 
-Authors:  
-Dennis Moore  
-Alan Achtenberg  
+_Authors:  _
+_Dennis Moore  _
+_Alan Achtenberg  _
 
-ZeroMQ Setup:  
+### ZeroMQ Setup:  
 Installation instructions (clone git repo to /usr/local/) - http://zeromq.org/intro:get-the-software
 
-ZeroMQ Guide - http://zguide.zeromq.org/page:all
+### ZeroMQ Guide 
+- http://zguide.zeromq.org/page:all
 
-High Level C Binding - http://czmq.zeromq.org/
+### High Level C Binding 
+- http://czmq.zeromq.org/
 
-To compile zmq programs, you must link with -lzmq (i.e. gcc hwserver.c -o hwserver -lzmq)
+**To compile zmq programs, you must link with -lzmq (i.e. gcc hwserver.c -o hwserver -lzmq)**
 
-Protobuf Setup:  
-Follow instructions here - https://developers.google.com/protocol-buffers/
+### Protobuf Setup:  
+Follow instructions [here](https://developers.google.com/protocol-buffers/)
 
-MongoDB Setup [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
+### MongoDB Setup [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
 
 To Do:  
 - Store the username in the session after successful authentication
